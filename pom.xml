@@ -21,13 +21,25 @@
 			<artifactId>openxava</artifactId>
 			<version>${openxava.version}</version>
 		</dependency>
-		
-		<!-- 
-		Para acceder a tu base de datos descomenta la entrada correspondiente 
-		de las dependencias de abajo. Si no encuentras la tuya, busca en
-		internet por la dependencia maven para tu base de datos y añádela
-		aquí tu mismo.
-		-->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.42</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.42</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <!--
+        Para acceder a tu base de datos descomenta la entrada correspondiente
+        de las dependencias de abajo. Si no encuentras la tuya, busca en
+        internet por la dependencia maven para tu base de datos y añádela
+        aquí tu mismo.
+        -->
 		
 		<!-- MySQL 
 		<dependency>
